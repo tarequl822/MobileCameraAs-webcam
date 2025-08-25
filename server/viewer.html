@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>LAN Webcam Viewer</title>
+<style>
+body { font-family: system-ui, Arial, sans-serif; margin: 0; display:
+grid; place-items: center; height: 100vh; background: #0b1020; }
+img { max-width: 90vw; max-height: 85vh; border-radius: 16px; boxshadow: 0 10px 30px rgba(0,0,0,0.5); background:#111; }
+.card { color: #eaeaf2; text-align: center; }
+a { color: #87cefa; }
+</style>
+</head>
+<body>
+<div class="card">
+<h1>LAN Webcam Stream</h1>
+<p>If you don't see video, make sure the Android app is running and
+sending frames.</p>
+<img src="/stream" alt="Webcam Stream" />
+<p>Open in OBS as a Browser source → URL: <code>http://192.168.0.105:5000</code></p>
+</div>
+</body>
+</html>
